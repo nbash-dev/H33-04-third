@@ -1,0 +1,14 @@
+Lesson 4 - Homework 1 terminal transcript
+
+$ mkdir H33-04-third
+$ cd H33-04-third
+$ git init -b main
+Initialized empty Git repository in H33-04-third/.git/
+$ git add index.html
+$ git commit -m "Add third repository webpage"
+[main (root-commit) 10d298a] Add third repository webpage
+ 1 file changed, 11 insertions(+)
+ create mode 100644 index.html
+$ git status
+On branch main
+nothing to commit, working tree clean
